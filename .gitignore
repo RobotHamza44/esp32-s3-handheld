@@ -1,0 +1,22 @@
+# Game files are copyrighted and must never be committed
+*.gb
+*.gbc
+*.sav
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Altium history, logs and generated output
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.PrjPcbStructure
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
